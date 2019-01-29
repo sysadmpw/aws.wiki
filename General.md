@@ -1,4 +1,4 @@
-- Region
-- Edge Location
-- Availability Zone
+### Region
+## Edge Location
+# Availability Zone
 
